@@ -1,0 +1,17 @@
+[project]
+name = "hello-machine-learning"
+version = "0.1.0"
+description = "A simple Python project demonstrating a hello machine learning scaffold."
+authors = [
+    { name = "Your Name", email = "you@example.com" },
+]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://example.com"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
